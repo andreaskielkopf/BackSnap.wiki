@@ -1,20 +1,19 @@
 Welcome to the BackSnap wiki!
 
-This is the place for a wish-list:
+Here is space for a wish list:
 
-* Deleting snapshots on backup-medium when the space gets low
-  Possible strategies are:
-  * only those snapshots remain that are actually on the pc
+* Delete snapshots on backup media when disk space is low
+    Possible strategies are:
+    * Only the snapshots that are actually on the PC remain
 
-    This is backup-only. We do not need to hold more snapshots then on the pc. 
-    The snapshots on PC are already managed by snapper-config.
+      This is just a backup. We don't need to store more snapshots than on PC.
+      The snapshots on the PC are already managed by snapper-config or timeshift.
     
-  * Delete inter median snapshots that are not present on PC any more.
+    * Delete intermediate snapshots that no longer exist on the PC.
 
-    This may save some metadata, and a little space (daily changing stuff like caches ...). 
-    And it keeps the sheer number of snapshots down.
+      This can save some metadata and a bit of space (daily changing things like caches...).
+      And it keeps the sheer number of snapshots down.
 
-  * Delete every oldest snapshot, if it is not present on pc any more
+    * Delete any oldest snapshot if it no longer exists on the PC
 
-    This may save a lot of space, because the oldest snapshot will hold a lot of outdated data.
-
+      This can save a lot of space since the oldest snapshot contains a lot of stale data.
