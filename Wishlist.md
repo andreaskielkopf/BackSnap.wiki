@@ -19,4 +19,4 @@ Here is space for a wish list:
       This can **save some space**, and a bit of metadata (files replaced by updates...).
       This may save **a lot** of space since the oldest snapshot contains a lot of stale data.
 * View fill level of the backup disk for info
-* Support Timeshift snapshots (not implemented yet)
+* Support Timeshift snapshots :ok: 
